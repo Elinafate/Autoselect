@@ -1,0 +1,152 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>AutoSelect | Autos Seminuevos Certificados</title>
+  <meta name="description" content="Compra y venta de autos seminuevos certificados. Inspección profesional, transparencia y atención personalizada en CDMX." />
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+  <style>
+    *{box-sizing:border-box;margin:0;padding:0;font-family:'Montserrat',sans-serif}
+    body{background:#111;color:#f4f4f4;line-height:1.6}
+    img{max-width:100%;display:block}
+    a{text-decoration:none;color:inherit}
+
+    header{background:#000;padding:1rem 5%;display:flex;align-items:center;justify-content:space-between;position:sticky;top:0;z-index:100;border-bottom:4px solid #ffc400}
+    header h1{color:#ffc400;font-weight:700;font-size:1.5rem}
+    nav a{margin-left:20px;font-weight:500}
+
+    .hero{background:#1a1a1a; height:90vh; display:flex; align-items:center; padding:0 5%;}
+    .hero-box{background:#ffc400;color:#000;padding:2rem;max-width:600px;border-left:none}
+    .hero h2{font-size:2.5rem;margin-bottom:1rem;color:#000}
+    .hero p{margin-bottom:1.5rem;color:#111}
+    .hero h2{font-size:2.5rem;margin-bottom:1rem}
+    .hero p{margin-bottom:1.5rem}
+    .btn{display:inline-block;background:#ffc400;color:#000;padding:.8rem 1.5rem;font-weight:700;margin-right:10px;border-radius:4px}
+
+    section{padding:4rem 5%}
+    .section-title{text-align:center;margin-bottom:3rem}
+    .section-title h2{font-size:2rem;color:#ffc400}
+
+    .grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:2rem}
+    .card{background:#1c1c1c;padding:1.5rem;border-radius:8px;box-shadow:0 5px 20px rgba(0,0,0,.4)}
+    .card h3{margin-bottom:.5rem;color:#ffc400}
+
+    .car-card img{border-radius:8px;margin-bottom:1rem;height:180px;object-fit:cover}
+    .price{font-size:1.2rem;font-weight:700;color:#00e676}
+
+    form{display:grid;gap:1rem}
+    input,textarea{padding:.7rem;border-radius:4px;border:none}
+    button{cursor:pointer;border:none}
+
+    footer{background:#000;text-align:center;padding:2rem;opacity:.8;font-size:.9rem}
+  </style>
+</head>
+<body>
+
+  <header>
+    <h1>Autoselect</h1>
+    <nav>
+      <a href="#inicio">Inicio</a>
+      <a href="#inventario">Inventario</a>
+      <a href="#servicios">Servicios</a>
+      <a href="#nosotros">Nosotros</a>
+      <a href="#contacto">Contacto</a>
+    </nav>
+  </header>
+
+  <section class="hero" id="inicio">
+    <div class="hero-box">
+      <h2>Autos Seminuevos Certificados</h2>
+      <p>Compra y venta de autos seminuevos con inspección profesional, transparencia y precio justo en CDMX.</p>
+      <a href="#inventario" class="btn">Ver Autos</a>
+      <a href="#contacto" class="btn">Vende tu Auto</a>
+    </div>
+  </section>
+
+  <section id="servicios">
+    <div class="section-title">
+      <h2>Nuestros Servicios</h2>
+    </div>
+    <div class="grid">
+      <div class="card">
+        <h3>Compra de Autos</h3>
+        <p>Compramos tu auto seminuevo con valuación justa y pago seguro.</p>
+      </div>
+      <div class="card">
+        <h3>Venta Certificada</h3>
+        <p>Autos revisados mecánicamente, con historial claro.</p>
+      </div>
+      <div class="card">
+        <h3>Consignación</h3>
+        <p>Vendemos tu auto por ti. Nos encargamos de todo el proceso.</p>
+      </div>
+    </div>
+  </section>
+
+  <section id="inventario">
+    <div class="section-title">
+      <h2>Autos Disponibles</h2>
+    </div>
+    <div class="grid">
+      <div class="card car-card">
+        <img src="toyota corola.png" alt="Toyota Corolla">
+        <h3>Toyota Corolla 2018</h3>
+        <p>85,000 km — Automático</p>
+        <p class="price">$250,000 MXN</p>
+      </div>
+      <div class="card car-card">
+        <img src="Honda Civic.png" alt="Honda Civic">
+        <h3>Honda Civic 2020</h3>
+        <p>60,000 km — Automático</p>
+        <p class="price">$310,000 MXN</p>
+      </div>
+      <div class="card car-card">
+        <img src="nissan versa.png" alt="Nissan Versa">
+        <h3>Nissan Versa 2019</h3>
+        <p>70,000 km — Manual</p>
+        <p class="price">$195,000 MXN</p>
+      </div>
+    </div>
+  </section>
+
+  <section id="nosotros">
+    <div class="section-title">
+      <h2>¿Por qué elegirnos?</h2>
+    </div>
+    <div class="grid">
+      <div class="card">
+        <h3>Inspección Profesional</h3>
+        <p>Cada auto pasa por revisión mecánica completa.</p>
+      </div>
+      <div class="card">
+        <h3>Transparencia Total</h3>
+        <p>Sin sorpresas ni costos ocultos.</p>
+      </div>
+      <div class="card">
+        <h3>Atención Personalizada</h3>
+        <p>Te acompañamos durante todo el proceso.</p>
+      </div>
+    </div>
+  </section>
+
+  <section id="contacto">
+    <div class="section-title">
+      <h2>Contáctanos</h2>
+      <p>Envíanos tus datos y te contactaremos a la brevedad.</p>
+    </div>
+    <form class="card">
+      <input type="text" placeholder="Nombre completo" required>
+      <input type="email" placeholder="Correo electrónico" required>
+      <input type="tel" placeholder="Teléfono / WhatsApp" required>
+      <textarea rows="4" placeholder="Escribe tu mensaje"></textarea>
+      <button class="btn" type="submit">Enviar mensaje</button>
+    </form>
+  </section>
+
+  <footer>
+    <p>© 2025 AutoSelect - Compra & Venta de Autos Seminuevos | CDMX</p>
+  </footer>
+
+</body>
+</html>
